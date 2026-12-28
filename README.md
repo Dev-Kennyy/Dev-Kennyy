@@ -8,38 +8,49 @@ I enjoy working across frontend and backend engineering, transforming ideas into
 
 Currently building and contributing to software products across healthcare technology, education, business operations, and digital platforms.
 
-### What I Work With
+### 🛠️ What I Work With
 
-**Languages**
+**Languages & Programming**
 
-TypeScript · JavaScript · SQL
+`TypeScript` `JavaScript` `SQL`
 
 **Frontend Development**
 
-React.js · Next.js · Tailwind CSS · HTML · CSS
+`React.js` `Next.js` `Tailwind CSS` `HTML5` `CSS3`
 
 **Animations & Interactions**
 
-Framer Motion · GSAP
+`Framer Motion` `GSAP`
 
 **Backend Development**
 
-Node.js · Express.js · NestJS · REST APIs
+`Node.js` `Express.js` `NestJS` `REST APIs`
 
 **Databases**
 
-MongoDB · PostgreSQL
+`MongoDB` `PostgreSQL`
 
 **Tools & Technologies**
 
-Git · GitHub · Docker · Postman · Vercel · Paystack &#x20;
+`Git` `GitHub` `Docker` `Postman` `Vercel` `Paystack`
 
-###
+### 💡 What I'm Interested In
 
-### Let's Connect
+- Software Engineering & System Design
+- Full-Stack Application Development
+- SaaS Architecture
+- Healthcare Technology
+- Artificial Intelligence & Machine Learning
+- Cloud Infrastructure & DevOps
+- Building Scalable Digital Products
 
-- Portfolio: [devkenny.vercel.app](https://devkenny.vercel.app)
-- GitHub: [github.com/Dev-Kennyy](https://github.com/Dev-Kennyy)
-- Gmail: [kehindesalimonu1@gmail.com](mailto\:kehindesalimonu1@gmail.com)
+### 🤝 Let's Connect
+
+- **Portfolio:** [devkenny.vercel.app](https://devkenny.vercel.app)
+- **GitHub:** [github.com/Dev-Kennyy](https://github.com/Dev-Kennyy)
+- **LinkedIn:** [linkedin.com/in/kehinde-salimonu-b7a956249](https://linkedin.com/in/kehinde-salimonu-b7a956249)
+- **Email:** [kehindesalimonu1@gmail.com](mailto:kehindesalimonu1@gmail.com)
+
+---
 
 I'm always interested in building meaningful products, collaborating with engineers, and exploring challenging software engineering problems.
