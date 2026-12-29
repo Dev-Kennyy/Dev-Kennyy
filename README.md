@@ -46,7 +46,7 @@ Currently building and contributing to software products across healthcare techn
 
 ### 🤝 Let's Connect
 
-- **Portfolio:** [devkenny.vercel.app](https://devkenny.vercel.app)
+- **Portfolio:** [kehindesalimonu.com](https://kehindesalimonu.com)
 - **GitHub:** [github.com/Dev-Kennyy](https://github.com/Dev-Kennyy)
 - **LinkedIn:** [linkedin.com/in/kehinde-salimonu-b7a956249](https://linkedin.com/in/kehinde-salimonu-b7a956249)
 - **Email:** [kehindesalimonu1@gmail.com](mailto:kehindesalimonu1@gmail.com)
